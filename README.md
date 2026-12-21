@@ -130,8 +130,6 @@ VitalWatch/
 7. Run `MainModule.java`.
 8. Follow the console menu and dashboard output.
 
-**Note:** Database credentials should be configured locally. Do not upload your actual `settings.properties` file to GitHub.
-
 ## 9. Unit Testing
 
 JUnit 5 is used for unit testing.
